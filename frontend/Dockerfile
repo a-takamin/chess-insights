@@ -1,4 +1,4 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
 # --- base: pnpm を用意（ローカルの ~/.npmrc には依存せず公開レジストリを使う） ---
 FROM node:22-bookworm-slim AS base
